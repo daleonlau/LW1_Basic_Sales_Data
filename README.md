@@ -1,3 +1,11 @@
+# Power BI Laboratory Activity 
+## Submitted By: 
+Laurence C. Daleon 
+## Laboratory Title: Laboratory Work 1 - Introduction to Business Intelligence & Power BI
+Laboratory Work [1] – [Getting Started with Power BI – Loading and Exploring Data] 
+## PDF Documentation 
+[Click here to view the PDF](./DALEON_LAURENCE_LW1.pdf)
+
 # <h1 align="center">Laboratory Work 1 - Introduction to Business Intelligence & Power BI</h1>
 <h1 align="center">📊BASIC SALES DATA📊</h1>
 
